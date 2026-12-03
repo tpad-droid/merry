@@ -6,18 +6,18 @@ log-level: info
 proxies:
 - name: 🇨🇿 CZ 01 - xiaohe
   type: vless
-  server: 91.199.147.41
-  port: 443
-  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
+  server: 153.76.190.31
+  port: 2083
+  uuid: d65fb384-5029-4edf-bdc7-0f5960600e3d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+  servername: speedtestmark.com
   network: ws
   ws-opts:
-    path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chromefp=chrome
+    path: /vless-ws
     headers:
-      Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+      Host: 153.76.190.31
 proxy-groups:
 - name: PROXIES
   type: select
