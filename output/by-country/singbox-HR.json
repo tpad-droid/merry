@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇷 IR 01 - xiaohe"
+        "🇭🇷 HR 01 - xiaohe",
+        "🇭🇷 HR 02 - xiaohe",
+        "🇭🇷 HR 03 - xiaohe",
+        "🇭🇷 HR 04 - xiaohe",
+        "🇭🇷 HR 05 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇷 IR 01 - xiaohe"
+        "🇭🇷 HR 01 - xiaohe",
+        "🇭🇷 HR 02 - xiaohe",
+        "🇭🇷 HR 03 - xiaohe",
+        "🇭🇷 HR 04 - xiaohe",
+        "🇭🇷 HR 05 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
