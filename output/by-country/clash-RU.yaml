@@ -41,18 +41,13 @@ proxies:
       Host: cdn.dobrotogether.fun
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   type: vless
-  server: 95.129.236.176
+  server: 81.163.22.114
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cdn.playremote.stream
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
+  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
 - name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
   type: vmess
   server: 136.176.124.8
